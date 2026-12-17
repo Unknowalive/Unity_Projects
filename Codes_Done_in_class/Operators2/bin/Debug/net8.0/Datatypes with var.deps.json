@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Datatypes with var/1.0.0": {
+        "runtime": {
+          "Datatypes with var.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Datatypes with var/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

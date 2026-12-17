@@ -1,0 +1,21 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 2142218685
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: af0ad54d7bb07e330eb6a3a353cd20f8
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: e9382dc4b19d670c321f75ecd250bee6
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 5e19398c7f781059d286c77e58c1f80a
+HashAppended: 0
+ClassTypes:
+- Class: 687078895
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Samples/2D Common/11.0.1/Sprite Atlas Samples/FromAssetBundle/FromAssetBundle.spriteatlasv2
+Dependencies: []
